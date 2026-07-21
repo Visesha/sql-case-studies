@@ -1,0 +1,3 @@
+# Raw Olist CSV data - too large for GitHub, download from Kaggle instead (see README)
+*.csv
+/data/
