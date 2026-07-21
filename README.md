@@ -19,7 +19,7 @@ Download them from the Kaggle link above, then follow the load steps below.
 'order_payments', 'order_reviews', 'geolocation', 'category_translation'.
 
 ## How to reproduce
-1. Run 'Olist-schema_and_load.sql' in MySQL Workbench to create the database and tables.
+1. Run '00-schema_and_load.sql' in MySQL Workbench to create the database and tables.
 2. Download the Olist dataset from Kaggle and place the CSVs in MySQL's
    'secure_file_priv' folder.
 3. Load each table using 'LOAD DATA INFILE' in the order noted at the bottom
